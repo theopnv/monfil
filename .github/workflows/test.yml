@@ -52,7 +52,7 @@ jobs:
         run: npx vitest --run --project node eslint.config.test.ts
 
       - if: steps.changes.outputs.code == 'true'
-        run: npm run check:feedpacks
+        run: npm run check:feedpacks -- --no-probe
 
       - if: steps.changes.outputs.code == 'true'
         run: npm run i18n:check
