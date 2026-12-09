@@ -37,7 +37,7 @@ ssh -S "$VM_SOCKET" -O exit "$VM_USER@$VM_HOST"
 ## Reproduce and fix
 
 1. Record the guest OS, CPU architecture, app version, exact actions, expected result, and actual result. Reproduce in the installed app first when the bug concerns an installer or a packaged app.
-2. Find the code on the Mac worktree (`graft` when the index exists, `rg` otherwise). For a bug fix, write a failing regression test before you edit the app.
+2. Find the code on the Mac worktree with `rg`. For a bug fix, write a failing regression test before you edit the app.
 3. Put the same revision on the guest: clone it and check it out, or send `git diff --binary HEAD > vm-change.patch` with `scp` and run `git apply vm-change.patch` there. Copy new untracked files separately.
 4. Use SSH for non-visual checks such as logs, `npm run lint`, packaging, and focused unit tests. Repeat the same reproduction steps after each change.
 5. Keep the fix in the Mac repository. Treat guest-only build changes as experiments, and record them before you decide whether they belong in the repository.
