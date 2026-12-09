@@ -54,7 +54,6 @@
       <outline text="Perplexity" title="Perplexity" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true"/>
       <outline text="Scale AI" title="Scale AI" type="rss" xmlUrl="https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true"/>
       <outline text="ElevenLabs" title="ElevenLabs" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/elevenlabs?includeCompensation=true"/>
-      <outline text="Cursor" title="Cursor" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"/>
       <outline text="Modal" title="Modal" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/modal?includeCompensation=true"/>
       <outline text="Fireworks AI" title="Fireworks AI" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/fireworks?includeCompensation=true"/>
       <outline text="Lovable" title="Lovable" type="rss" xmlUrl="https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true"/>
