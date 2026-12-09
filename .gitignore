@@ -106,16 +106,10 @@ test-reports/
 # TanStack Router
 src/renderer/routeTree.gen.ts
 
-# graft is an optional per-developer tool, not a project dependency. These are
-# regenerated locally by its own Claude Code setup for anyone who opts in.
-/graft/
+# Per-developer Claude Code setup.
 .claude/settings.json
 .claude/helpers/complexity-hook.mjs
-.claude/helpers/graft-hooks.cjs
-.claude/helpers/graft-statusline.cjs
-.ai/skills/graft/
 .mcp.json
-.claude/helpers/statusline-merged.sh
 
 # Claude Code agent worktrees: full checkouts of this repo, each with its own node_modules.
 .claude/worktrees/
