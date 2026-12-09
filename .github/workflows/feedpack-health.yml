@@ -1,0 +1,81 @@
+name: Feedpack health
+
+# Job boards close or move without notice, so probing them in every PR's lint job failed unrelated changes.
+# This workflow probes them weekly and on PRs that change a feedpack, and keeps one issue open while a board is dead.
+on:
+  schedule:
+    - cron: '41 6 * * 1'
+  pull_request:
+    paths:
+      - 'feedpacks/**'
+      - 'scripts/check-feedpacks.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: feedpack-health-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+
+      - name: Probe job boards
+        id: probe
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm run check:feedpacks 2>&1 | tee "$RUNNER_TEMP/feedpack-health.txt"
+
+      - name: Update dead job boards issue
+        if: github.event_name != 'pull_request'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+        env:
+          OUTCOME: ${{ steps.probe.outcome }}
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- feedpack-health -->';
+            const title = 'Dead feedpack job boards';
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              ...context.repo,
+              state: 'open',
+              per_page: 100,
+            });
+            const issue = issues.find((item) =>
+              !item.pull_request && item.title === title && item.body?.startsWith(marker)
+            );
+
+            if (process.env.OUTCOME === 'failure') {
+              const output = fs.readFileSync(`${process.env.RUNNER_TEMP}/feedpack-health.txt`, 'utf8');
+              const runUrl = `${process.env.GITHUB_SERVER_URL}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+              const body = `${marker}\nRemove or replace each dead board in its OPML file and lower the pack's \`sourceCount\` in \`feedpacks/index.json\`.\n\n\`\`\`\n${output.trim()}\n\`\`\`\n\n[Feedpack health run](${runUrl})`;
+
+              if (issue) {
+                await github.rest.issues.update({ ...context.repo, issue_number: issue.number, body });
+              } else {
+                await github.rest.issues.create({ ...context.repo, title, body });
+              }
+            } else if (issue) {
+              await github.rest.issues.update({
+                ...context.repo,
+                issue_number: issue.number,
+                state: 'closed',
+                state_reason: 'completed',
+              });
+            }
+
+      - name: Fail on dead job boards
+        if: steps.probe.outcome == 'failure'
+        run: exit 1
