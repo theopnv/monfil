@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Movies &amp; TV</title></head>
+  <body>
+    <outline text="News">
+      <outline text="Variety" title="Variety" type="rss" xmlUrl="https://variety.com/feed/"/>
+      <outline text="Deadline" title="Deadline" type="rss" xmlUrl="https://deadline.com/feed/"/>
+      <outline text="The Hollywood Reporter" title="The Hollywood Reporter" type="rss" xmlUrl="https://www.hollywoodreporter.com/feed/"/>
+      <outline text="IndieWire" title="IndieWire" type="rss" xmlUrl="https://www.indiewire.com/feed/"/>
+      <outline text="TheWrap" title="TheWrap" type="rss" xmlUrl="https://www.thewrap.com/feed/"/>
+      <outline text="Vulture" title="Vulture" type="rss" xmlUrl="https://www.vulture.com/rss/index.xml"/>
+    </outline>
+    <outline text="Criticism &amp; Culture">
+      <outline text="/Film" title="/Film" type="rss" xmlUrl="https://www.slashfilm.com/feed/"/>
+      <outline text="Slant Magazine" title="Slant Magazine" type="rss" xmlUrl="https://www.slantmagazine.com/feed/"/>
+      <outline text="The Film Stage" title="The Film Stage" type="rss" xmlUrl="https://thefilmstage.com/feed/"/>
+      <outline text="RogerEbert.com" title="RogerEbert.com" type="rss" xmlUrl="https://www.rogerebert.com/feed"/>
+      <outline text="Den of Geek" title="Den of Geek" type="rss" xmlUrl="https://www.denofgeek.com/feed/"/>
+    </outline>
+    <outline text="Craft &amp; Streaming">
+      <outline text="No Film School" title="No Film School" type="rss" xmlUrl="https://nofilmschool.com/rss.xml"/>
+      <outline text="Cartoon Brew" title="Cartoon Brew" type="rss" xmlUrl="https://www.cartoonbrew.com/feed"/>
+      <outline text="Anime News Network" title="Anime News Network" type="rss" xmlUrl="https://www.animenewsnetwork.com/all/rss.xml"/>
+      <outline text="What&#x27;s on Netflix" title="What&#x27;s on Netflix" type="rss" xmlUrl="https://www.whats-on-netflix.com/feed/"/>
+    </outline>
+    <outline text="Video">
+      <outline text="Cinema Therapy" title="Cinema Therapy" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCCYX4s1DCn51Hpf1peHS30Q"/>
+      <outline text="RedLetterMedia" title="RedLetterMedia" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCrTNhL_yO3tPTdQ5XgmmWjA"/>
+    </outline>
+    <outline text="Social">
+      <outline text="Deadline (Bluesky)" title="Deadline (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/deadline.com/rss"/>
+      <outline text="IndieWire (Bluesky)" title="IndieWire (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/indiewire.com/rss"/>
+      <outline text="The Film Stage (Bluesky)" title="The Film Stage (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/thefilmstage.com/rss"/>
+      <outline text="Vulture (Bluesky)" title="Vulture (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/vulture.com/rss"/>
+      <outline text="Slant Magazine (Bluesky)" title="Slant Magazine (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/slantmagazine.com/rss"/>
+    </outline>
+  </body>
+</opml>

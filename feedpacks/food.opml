@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Food &amp; Cooking</title></head>
+  <body>
+    <outline text="News &amp; Culture">
+      <outline text="Eater" title="Eater" type="rss" xmlUrl="https://www.eater.com/rss/index.xml"/>
+      <outline text="Serious Eats" title="Serious Eats" type="rss" xmlUrl="https://www.seriouseats.com/atom.xml"/>
+      <outline text="Bon Appétit" title="Bon Appétit" type="rss" xmlUrl="https://www.bonappetit.com/feed/rss"/>
+      <outline text="The Kitchn" title="The Kitchn" type="rss" xmlUrl="https://www.thekitchn.com/main.rss"/>
+      <outline text="Delish" title="Delish" type="rss" xmlUrl="https://www.delish.com/rss/all.xml/"/>
+      <outline text="Saveur" title="Saveur" type="rss" xmlUrl="https://www.saveur.com/feed/"/>
+      <outline text="TASTE" title="TASTE" type="rss" xmlUrl="https://www.tastecooking.com/feed/"/>
+    </outline>
+    <outline text="Coffee &amp; Drinks">
+      <outline text="Sprudge" title="Sprudge" type="rss" xmlUrl="https://sprudge.com/feed"/>
+      <outline text="Perfect Daily Grind" title="Perfect Daily Grind" type="rss" xmlUrl="https://perfectdailygrind.com/feed/"/>
+      <outline text="Daily Coffee News" title="Daily Coffee News" type="rss" xmlUrl="https://dailycoffeenews.com/feed/"/>
+      <outline text="VinePair" title="VinePair" type="rss" xmlUrl="https://vinepair.com/feed/"/>
+      <outline text="PUNCH" title="PUNCH" type="rss" xmlUrl="https://punchdrink.com/feed/"/>
+    </outline>
+    <outline text="Recipes">
+      <outline text="Budget Bytes" title="Budget Bytes" type="rss" xmlUrl="https://www.budgetbytes.com/feed/"/>
+      <outline text="RecipeTin Eats" title="RecipeTin Eats" type="rss" xmlUrl="https://www.recipetineats.com/feed/"/>
+      <outline text="Sally&#x27;s Baking Addiction" title="Sally&#x27;s Baking Addiction" type="rss" xmlUrl="https://sallysbakingaddiction.com/feed/"/>
+      <outline text="Skinnytaste" title="Skinnytaste" type="rss" xmlUrl="https://www.skinnytaste.com/feed/"/>
+    </outline>
+    <outline text="Video">
+      <outline text="Tasty" title="Tasty" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJFp8uSYCjXOMnkUyb3CQ3Q"/>
+      <outline text="Bon Appétit (YouTube)" title="Bon Appétit (YouTube)" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbpMy0Fg74eXXkvxJrtEn3w"/>
+      <outline text="Food52" title="Food52" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCfFI8jIjvIApUACJ3qjax2w"/>
+      <outline text="Sorted Food" title="Sorted Food" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCfyehHM_eo4g5JUyWmms2LA"/>
+      <outline text="America&#x27;s Test Kitchen" title="America&#x27;s Test Kitchen" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCxAS_aK7sS2x_bqnlJHDSHw"/>
+      <outline text="J. Kenji López-Alt" title="J. Kenji López-Alt" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCqqJQ_cXSat0KIAVfIfKkVA"/>
+      <outline text="Mark Wiens" title="Mark Wiens" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyEd6QBSgat5kkC6svyjudA"/>
+      <outline text="First We Feast" title="First We Feast" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPD_bxCRGpmmeQcbe2kpPaA"/>
+    </outline>
+    <outline text="Social">
+      <outline text="Saveur (Bluesky)" title="Saveur (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/saveur.com/rss"/>
+      <outline text="Food &amp; Wine (Bluesky)" title="Food &amp; Wine (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/foodandwine.com/rss"/>
+    </outline>
+  </body>
+</opml>

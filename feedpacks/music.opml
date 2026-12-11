@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Music</title></head>
+  <body>
+    <outline text="News &amp; Reviews">
+      <outline text="Pitchfork" title="Pitchfork" type="rss" xmlUrl="https://pitchfork.com/feed/feed-news/rss"/>
+      <outline text="Stereogum" title="Stereogum" type="rss" xmlUrl="https://www.stereogum.com/feed/"/>
+      <outline text="Consequence" title="Consequence" type="rss" xmlUrl="https://consequence.net/feed/"/>
+      <outline text="Billboard" title="Billboard" type="rss" xmlUrl="https://www.billboard.com/feed/"/>
+      <outline text="NME" title="NME" type="rss" xmlUrl="https://www.nme.com/feed"/>
+      <outline text="Rolling Stone Music" title="Rolling Stone Music" type="rss" xmlUrl="https://www.rollingstone.com/music/feed/"/>
+      <outline text="The Quietus" title="The Quietus" type="rss" xmlUrl="https://thequietus.com/feed"/>
+      <outline text="The FADER" title="The FADER" type="rss" xmlUrl="https://www.thefader.com/feed"/>
+      <outline text="Far Out Magazine" title="Far Out Magazine" type="rss" xmlUrl="https://faroutmagazine.co.uk/feed/"/>
+    </outline>
+    <outline text="Industry">
+      <outline text="Music Business Worldwide" title="Music Business Worldwide" type="rss" xmlUrl="https://www.musicbusinessworldwide.com/feed/"/>
+      <outline text="Digital Music News" title="Digital Music News" type="rss" xmlUrl="https://www.digitalmusicnews.com/feed/"/>
+      <outline text="Hypebot" title="Hypebot" type="rss" xmlUrl="https://www.hypebot.com/feed"/>
+    </outline>
+    <outline text="Gear &amp; Craft">
+      <outline text="Guitar World" title="Guitar World" type="rss" xmlUrl="https://www.guitarworld.com/feeds/all"/>
+      <outline text="MusicRadar" title="MusicRadar" type="rss" xmlUrl="https://www.musicradar.com/feeds.xml"/>
+      <outline text="Louder" title="Louder" type="rss" xmlUrl="https://www.loudersound.com/feeds/all"/>
+    </outline>
+    <outline text="Video">
+      <outline text="NPR Music" title="NPR Music" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A"/>
+      <outline text="Rick Beato" title="Rick Beato" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJquYOG5EL82sKTfH9aMA9Q"/>
+      <outline text="Adam Neely" title="Adam Neely" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCnkp4xDOwqqJD7sSM3xdUiQ"/>
+      <outline text="theneedledrop" title="theneedledrop" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCt7fwAhXDy3oNFTAzF2o8Pw"/>
+    </outline>
+    <outline text="Social">
+      <outline text="Stereogum (Bluesky)" title="Stereogum (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/stereogum.com/rss"/>
+      <outline text="Billboard (Bluesky)" title="Billboard (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/billboard.com/rss"/>
+      <outline text="NME (Bluesky)" title="NME (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/nme.com/rss"/>
+      <outline text="Rolling Stone (Bluesky)" title="Rolling Stone (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/rollingstone.com/rss"/>
+      <outline text="The Quietus (Bluesky)" title="The Quietus (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/thequietus.com/rss"/>
+      <outline text="DJ Mag (Bluesky)" title="DJ Mag (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/djmag.com/rss"/>
+    </outline>
+  </body>
+</opml>
