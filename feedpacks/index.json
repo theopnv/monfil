@@ -522,6 +522,106 @@
       "opml": "video-games.opml"
     },
     {
+      "slug": "space",
+      "title": "Space & Astronomy",
+      "description": "Spaceflight news, agencies and observatories, astronomy, and space video channels.",
+      "i18n": {
+        "fr": { "title": "Espace et astronomie", "description": "Actualité spatiale, agences, observatoires, astronomie et chaînes vidéo." },
+        "de": { "title": "Raumfahrt & Astronomie", "description": "Raumfahrt-Nachrichten, Raumfahrtagenturen, Sternwarten, Astronomie und Videokanäle." },
+        "es": { "title": "Espacio y astronomía", "description": "Noticias espaciales, agencias, observatorios, astronomía y canales de vídeo." },
+        "it": { "title": "Spazio e astronomia", "description": "Notizie spaziali, agenzie, osservatori, astronomia e canali video." },
+        "pt": { "title": "Espaço e astronomia", "description": "Notícias espaciais, agências, observatórios, astronomia e canais de vídeo." },
+        "zh": { "title": "太空与天文", "description": "航天新闻、航天机构、天文台、天文学和视频频道。" },
+        "ja": { "title": "宇宙と天文学", "description": "宇宙ニュース、宇宙機関、天文台、天文学、動画チャンネル。" },
+        "ar": { "title": "الفضاء والفلك", "description": "أخبار الفضاء ووكالات الفضاء والمراصد وعلم الفلك وقنوات الفيديو." }
+      },
+      "tags": ["space", "astronomy", "spaceflight", "nasa", "esa"],
+      "curator": "Monfil",
+      "sourceCount": 23,
+      "updatedAt": "2026-12-11",
+      "opml": "space.opml"
+    },
+    {
+      "slug": "movies-tv",
+      "title": "Movies & TV",
+      "description": "Film and TV news, criticism, craft, streaming, and video essays.",
+      "i18n": {
+        "fr": { "title": "Cinéma et séries", "description": "Actualité du cinéma et des séries, critiques, métiers de l'image, streaming et vidéos." },
+        "de": { "title": "Filme & Serien", "description": "Film- und Serien-Nachrichten, Kritiken, Handwerk, Streaming und Video." },
+        "es": { "title": "Cine y series", "description": "Noticias de cine y series, crítica, oficio, streaming y vídeo." },
+        "it": { "title": "Cinema e serie TV", "description": "Notizie su cinema e serie TV, critica, mestiere, streaming e video." },
+        "pt": { "title": "Filmes e séries", "description": "Notícias de cinema e séries, crítica, ofício, streaming e vídeo." },
+        "zh": { "title": "电影与电视", "description": "电影和剧集新闻、影评、创作技艺、流媒体与视频。" },
+        "ja": { "title": "映画とテレビ", "description": "映画・ドラマのニュース、批評、制作の技、ストリーミング、動画。" },
+        "ar": { "title": "الأفلام والتلفزيون", "description": "أخبار الأفلام والمسلسلات والنقد والحرفة والبث والفيديو." }
+      },
+      "tags": ["movies", "tv", "film", "streaming", "cinema"],
+      "curator": "Monfil",
+      "sourceCount": 22,
+      "updatedAt": "2026-12-11",
+      "opml": "movies-tv.opml"
+    },
+    {
+      "slug": "music",
+      "title": "Music",
+      "description": "Music news and reviews, industry coverage, gear and craft, and music video channels.",
+      "i18n": {
+        "fr": { "title": "Musique", "description": "Actualité musicale, critiques, industrie, matériel et chaînes vidéo." },
+        "de": { "title": "Musik", "description": "Musik-Nachrichten, Kritiken, Branche, Equipment und Videokanäle." },
+        "es": { "title": "Música", "description": "Noticias musicales, reseñas, industria, equipo y canales de vídeo." },
+        "it": { "title": "Musica", "description": "Notizie musicali, recensioni, industria, strumentazione e canali video." },
+        "pt": { "title": "Música", "description": "Notícias musicais, resenhas, indústria, equipamento e canais de vídeo." },
+        "zh": { "title": "音乐", "description": "音乐新闻、乐评、产业、器材与视频频道。" },
+        "ja": { "title": "音楽", "description": "音楽ニュース、レビュー、業界、機材、動画チャンネル。" },
+        "ar": { "title": "الموسيقى", "description": "أخبار الموسيقى والمراجعات والصناعة والمعدات وقنوات الفيديو." }
+      },
+      "tags": ["music", "albums", "concerts", "industry", "gear"],
+      "curator": "Monfil",
+      "sourceCount": 25,
+      "updatedAt": "2026-12-11",
+      "opml": "music.opml"
+    },
+    {
+      "slug": "food",
+      "title": "Food & Cooking",
+      "description": "Food culture and news, coffee and drinks, recipes, and cooking video channels.",
+      "i18n": {
+        "fr": { "title": "Cuisine et gastronomie", "description": "Actualité culinaire, boissons et café, recettes et chaînes vidéo." },
+        "de": { "title": "Essen & Kochen", "description": "Food-Nachrichten, Kaffee und Getränke, Rezepte und Videokanäle." },
+        "es": { "title": "Comida y cocina", "description": "Noticias gastronómicas, café y bebidas, recetas y canales de vídeo." },
+        "it": { "title": "Cibo e cucina", "description": "Notizie gastronomiche, caffè e bevande, ricette e canali video." },
+        "pt": { "title": "Comida e culinária", "description": "Notícias gastronômicas, café e bebidas, receitas e canais de vídeo." },
+        "zh": { "title": "美食与烹饪", "description": "美食新闻、咖啡与饮品、食谱和视频频道。" },
+        "ja": { "title": "料理とグルメ", "description": "グルメニュース、コーヒーとドリンク、レシピ、動画チャンネル。" },
+        "ar": { "title": "الطعام والطبخ", "description": "أخبار الطعام والقهوة والمشروبات والوصفات وقنوات الفيديو." }
+      },
+      "tags": ["food", "cooking", "recipes", "coffee", "drinks"],
+      "curator": "Monfil",
+      "sourceCount": 26,
+      "updatedAt": "2026-12-11",
+      "opml": "food.opml"
+    },
+    {
+      "slug": "health",
+      "title": "Health & Medicine",
+      "description": "Health and medical news, research, nutrition, and evidence-minded video channels.",
+      "i18n": {
+        "fr": { "title": "Santé et médecine", "description": "Actualité de la santé, recherche médicale, nutrition et chaînes vidéo." },
+        "de": { "title": "Gesundheit & Medizin", "description": "Gesundheitsnachrichten, medizinische Forschung, Ernährung und Videokanäle." },
+        "es": { "title": "Salud y medicina", "description": "Noticias de salud, investigación médica, nutrición y canales de vídeo." },
+        "it": { "title": "Salute e medicina", "description": "Notizie sulla salute, ricerca medica, nutrizione e canali video." },
+        "pt": { "title": "Saúde e medicina", "description": "Notícias de saúde, pesquisa médica, nutrição e canais de vídeo." },
+        "zh": { "title": "健康与医学", "description": "健康新闻、医学研究、营养与视频频道。" },
+        "ja": { "title": "健康と医学", "description": "健康ニュース、医学研究、栄養、動画チャンネル。" },
+        "ar": { "title": "الصحة والطب", "description": "أخبار الصحة والأبحاث الطبية والتغذية وقنوات الفيديو." }
+      },
+      "tags": ["health", "medicine", "nutrition", "research", "healthcare"],
+      "curator": "Monfil",
+      "sourceCount": 20,
+      "updatedAt": "2026-12-11",
+      "opml": "health.opml"
+    },
+    {
       "slug": "veille-tech-fr",
       "title": "Veille Tech FR",
       "description": "Actualité tech, dev, sécurité et libertés numériques en français.",

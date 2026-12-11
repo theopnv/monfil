@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Health &amp; Medicine</title></head>
+  <body>
+    <outline text="News">
+      <outline text="STAT" title="STAT" type="rss" xmlUrl="https://www.statnews.com/feed/"/>
+      <outline text="MedPage Today" title="MedPage Today" type="rss" xmlUrl="https://www.medpagetoday.com/rss/headlines.xml"/>
+      <outline text="KFF Health News" title="KFF Health News" type="rss" xmlUrl="https://kffhealthnews.org/feed/"/>
+      <outline text="Healthcare Dive" title="Healthcare Dive" type="rss" xmlUrl="https://www.healthcaredive.com/feeds/news/"/>
+      <outline text="BioPharma Dive" title="BioPharma Dive" type="rss" xmlUrl="https://www.biopharmadive.com/feeds/news/"/>
+      <outline text="MedCity News" title="MedCity News" type="rss" xmlUrl="https://medcitynews.com/feed/"/>
+      <outline text="NPR Health" title="NPR Health" type="rss" xmlUrl="https://feeds.npr.org/1128/rss.xml"/>
+    </outline>
+    <outline text="Research">
+      <outline text="Medical Xpress" title="Medical Xpress" type="rss" xmlUrl="https://medicalxpress.com/rss-feed/"/>
+      <outline text="Neuroscience News" title="Neuroscience News" type="rss" xmlUrl="https://neurosciencenews.com/feed/"/>
+      <outline text="Science-Based Medicine" title="Science-Based Medicine" type="rss" xmlUrl="https://sciencebasedmedicine.org/feed/"/>
+      <outline text="Harvard Gazette: Health &amp; Medicine" title="Harvard Gazette: Health &amp; Medicine" type="rss" xmlUrl="https://news.harvard.edu/gazette/section/health-medicine/feed/"/>
+    </outline>
+    <outline text="Nutrition">
+      <outline text="NutritionFacts.org" title="NutritionFacts.org" type="rss" xmlUrl="https://nutritionfacts.org/feed/"/>
+    </outline>
+    <outline text="Video">
+      <outline text="Andrew Huberman" title="Andrew Huberman" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3LIg"/>
+      <outline text="Peter Attia MD" title="Peter Attia MD" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"/>
+      <outline text="NutritionFacts.org (YouTube)" title="NutritionFacts.org (YouTube)" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCddn8dUxYdgJz3Qr5mjADtA"/>
+      <outline text="MedCram" title="MedCram" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCG-iSMVtWbbwDDXgXXypARQ"/>
+    </outline>
+    <outline text="Social">
+      <outline text="STAT (Bluesky)" title="STAT (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/statnews.com/rss"/>
+      <outline text="KFF Health News (Bluesky)" title="KFF Health News (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/kffhealthnews.org/rss"/>
+      <outline text="MedPage Today (Bluesky)" title="MedPage Today (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/medpagetoday.com/rss"/>
+      <outline text="KFF (Bluesky)" title="KFF (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/kff.org/rss"/>
+    </outline>
+  </body>
+</opml>

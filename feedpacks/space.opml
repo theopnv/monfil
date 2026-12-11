@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Space &amp; Astronomy</title></head>
+  <body>
+    <outline text="News">
+      <outline text="Space.com" title="Space.com" type="rss" xmlUrl="https://www.space.com/feeds/all"/>
+      <outline text="Universe Today" title="Universe Today" type="rss" xmlUrl="https://www.universetoday.com/feed"/>
+      <outline text="SpaceNews" title="SpaceNews" type="rss" xmlUrl="https://spacenews.com/feed/"/>
+      <outline text="NASASpaceflight" title="NASASpaceflight" type="rss" xmlUrl="https://www.nasaspaceflight.com/feed/"/>
+      <outline text="Spaceflight Now" title="Spaceflight Now" type="rss" xmlUrl="https://spaceflightnow.com/feed/"/>
+      <outline text="Payload" title="Payload" type="rss" xmlUrl="https://payloadspace.com/feed/"/>
+      <outline text="Ars Technica: Space" title="Ars Technica: Space" type="rss" xmlUrl="https://arstechnica.com/space/feed/"/>
+    </outline>
+    <outline text="Agencies &amp; Observatories">
+      <outline text="NASA" title="NASA" type="rss" xmlUrl="https://www.nasa.gov/feed/"/>
+      <outline text="ESA Top News" title="ESA Top News" type="rss" xmlUrl="https://www.esa.int/rssfeed/TopNews"/>
+      <outline text="The Planetary Society" title="The Planetary Society" type="rss" xmlUrl="https://www.planetary.org/rss/articles"/>
+      <outline text="Sky &amp; Telescope" title="Sky &amp; Telescope" type="rss" xmlUrl="https://skyandtelescope.org/feed/"/>
+      <outline text="EarthSky" title="EarthSky" type="rss" xmlUrl="https://earthsky.org/feed/"/>
+      <outline text="Centauri Dreams" title="Centauri Dreams" type="rss" xmlUrl="https://www.centauri-dreams.org/feed/"/>
+    </outline>
+    <outline text="Video">
+      <outline text="Scott Manley" title="Scott Manley" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCxzC4EngIsMrPmbm6Nxvb-A"/>
+      <outline text="Everyday Astronaut" title="Everyday Astronaut" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6uKrU_WqJ1R2HMTY3LIx5Q"/>
+      <outline text="PBS Space Time" title="PBS Space Time" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC7_gcs09iThXybpVgjHZ_7g"/>
+      <outline text="Fraser Cain" title="Fraser Cain" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCogrSQkBJn1KF0N9I4oM7eQ"/>
+      <outline text="Isaac Arthur" title="Isaac Arthur" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZFipeZtQM5CKUjx6grh54g"/>
+      <outline text="NASA" title="NASA" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCLA_DiR1FfKNvjuUpBHmylQ"/>
+      <outline text="NASASpaceflight (YouTube)" title="NASASpaceflight (YouTube)" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSUu1lih2RifWkKtDOJdsBA"/>
+    </outline>
+    <outline text="Social">
+      <outline text="European Space Agency (Bluesky)" title="European Space Agency (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/esa.int/rss"/>
+      <outline text="NASASpaceflight (Bluesky)" title="NASASpaceflight (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/nasaspaceflight.com/rss"/>
+      <outline text="Space.com (Bluesky)" title="Space.com (Bluesky)" type="rss" xmlUrl="https://bsky.app/profile/space.com/rss"/>
+    </outline>
+  </body>
+</opml>
