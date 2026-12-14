@@ -15,12 +15,14 @@ main ──> complexity-ingest.yml ──> devanalytics Action ──> Worker �
 
 ## Stay below the limits
 
-Two ESLint rules from `eslint-plugin-sonarjs` apply to `src/**/*.{ts,tsx}`, configured in `eslint.config.ts`:
+Two ESLint rules from `scripts/lint/complexity.mts` apply to `src/**/*.{ts,tsx}`, configured in `eslint.config.ts`:
 
 | Rule | Limit | What it measures |
 | --- | --- | --- |
-| `@sonarjs/cognitive-complexity` | 15 | How hard the code is to read. Nesting costs more than flat code. |
-| `@sonarjs/cyclomatic-complexity` | 10 | The number of paths through the function, so the number of tests it needs. |
+| `complexity/cognitive` | 15 | How hard the code is to read. Nesting costs more than flat code. |
+| `complexity/cyclomatic` | 10 | The number of paths through the function, so the number of tests it needs. |
+
+The lint rules, the pull request report and the dashboard use the same scores. `scripts/complexity/score.mts` is a copy of `metrics/complexity/score.ts` of Devanalytics, which [describes how each score is counted](https://github.com/theopnv/devanalytics/blob/main/metrics/complexity/README.md#scores). Change the scorer in Devanalytics first, then update the copy and the commit of the Action in the workflows together.
 
 Test files and `src/renderer/components/untitled-ui/` have no limit. `npm run lint` and the pre-commit hook fail when a function goes above a limit.
 
@@ -88,7 +90,7 @@ npm run complexity:report -- compare base.json head.json
 }
 ```
 
-The script in `scripts/complexity/` runs the two rules with their limits at 0, without type information, and joins the scores for each function. Its inline ESLint config ignores the repository's own config, so the same rules also measure old commits.
+The script in `scripts/complexity/` parses each file without type information and scores each function. It reads no ESLint config, so the same rules also measure old commits. It skips `src/renderer/components/untitled-ui/` and the generated route tree.
 
 `file` and `qualified_name` identify a function across commits. The name comes from the syntax tree, so a new line above a function changes only `line`:
 
@@ -105,7 +107,7 @@ The script in `scripts/complexity/` runs the two rules with their limits at 0, w
 
 ## Store the history
 
-[Devanalytics](https://github.com/theopnv/devanalytics) stores the snapshots. Its GitHub Action measures the checkout in CI and sends one JSON snapshot to a Cloudflare Worker, which keeps it in a D1 database. The same Worker also stores [code coverage](../coverage/) and [CI health](../ci-health/). Its `complexity` metric measures with the same two rules and the same limits as the scripts in `scripts/complexity/`.
+[Devanalytics](https://github.com/theopnv/devanalytics) stores the snapshots. Its GitHub Action measures the checkout in CI and sends one JSON snapshot to a Cloudflare Worker, which keeps it in a D1 database. The same Worker also stores [code coverage](../coverage/) and [CI health](../ci-health/). Its `complexity` metric gives each function the same scores as the scripts in `scripts/complexity/`, with the same limits. It also measures `src/renderer/components/untitled-ui/`, so the dashboard counts more functions than the pull request report.
 
 The database has two tables:
 

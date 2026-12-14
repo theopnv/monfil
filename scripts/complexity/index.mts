@@ -20,10 +20,7 @@ async function main() {
     return;
   }
   const root = path.resolve(values.root ?? process.cwd());
-  const { snapshot: result, warnings } = await snapshot(root);
-  for (const warning of warnings) {
-    process.stderr.write(`warning: ${warning}\n`);
-  }
+  const result = await snapshot(root);
   const json = `${JSON.stringify(result, null, 2)}\n`;
   if (values.out) {
     await writeFile(values.out, json);

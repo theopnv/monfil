@@ -21,7 +21,7 @@ jobs:
       # Reading the jobs and the logs of another run needs actions: read.
       actions: read
     steps:
-      - uses: theopnv/devanalytics/action@v0.0.1
+      - uses: theopnv/devanalytics/action@9a1a72c92a8f42fa646a4a75f38a2e9e3f778848
         with:
           metric: ci
           worker-url: ${{ vars.DEVANALYTICS_URL }}
@@ -53,7 +53,7 @@ jobs:
             mv "$dir" "reports/${dir#"$PREFIX"}"
           done
 
-      - uses: theopnv/devanalytics/action@v0.0.1
+      - uses: theopnv/devanalytics/action@9a1a72c92a8f42fa646a4a75f38a2e9e3f778848
         with:
           metric: tests
           worker-url: ${{ vars.DEVANALYTICS_URL }}

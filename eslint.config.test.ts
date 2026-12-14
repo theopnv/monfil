@@ -98,7 +98,7 @@ describe('complexity limits', () => {
 }
 `;
 
-  test.each(['@sonarjs/cognitive-complexity', '@sonarjs/cyclomatic-complexity'])('rejects %s above the limit in app code', async (ruleId) => {
+  test.each(['complexity/cognitive', 'complexity/cyclomatic'])('rejects %s above the limit in app code', async (ruleId) => {
     // Act
     const count = await ruleErrors(nestedConditions, 'src/main/example.ts', ruleId);
 
@@ -107,10 +107,10 @@ describe('complexity limits', () => {
   });
 
   test.each([
-    ['src/renderer/components/untitled-ui/base/buttons/button.tsx', '@sonarjs/cognitive-complexity'],
-    ['src/renderer/components/untitled-ui/base/buttons/button.tsx', '@sonarjs/cyclomatic-complexity'],
-    ['src/main/app/settings.test.ts', '@sonarjs/cognitive-complexity'],
-    ['src/main/app/settings.test.ts', '@sonarjs/cyclomatic-complexity'],
+    ['src/renderer/components/untitled-ui/base/buttons/button.tsx', 'complexity/cognitive'],
+    ['src/renderer/components/untitled-ui/base/buttons/button.tsx', 'complexity/cyclomatic'],
+    ['src/main/app/settings.test.ts', 'complexity/cognitive'],
+    ['src/main/app/settings.test.ts', 'complexity/cyclomatic'],
   ])('allows complex code in %s for %s', async (filePath, ruleId) => {
     // Act
     const [result] = await eslint.lintText(nestedConditions, { filePath });

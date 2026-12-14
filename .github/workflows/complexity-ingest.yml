@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: theopnv/devanalytics/action@v0.0.1
+      - uses: theopnv/devanalytics/action@9a1a72c92a8f42fa646a4a75f38a2e9e3f778848
         with:
           metric: complexity
           worker-url: ${{ vars.DEVANALYTICS_URL }}
