@@ -54,6 +54,20 @@ function useFetchRowIntoRiver(enabled: boolean, load: () => Promise<RiverPage>, 
   }, [enabled, load, merge]);
 }
 
+function ArticleNotFound({ saved, onNavigateHome }: { saved: boolean; onNavigateHome: () => void }) {
+  const { t } = useTranslation('reader');
+  return (
+    <div className="flex h-full w-full items-center justify-center">
+      <div className="text-center">
+        <p className="mb-4 text-tertiary">{t('notFound')}</p>
+        <Button color="secondary" onPress={onNavigateHome}>
+          {saved ? t('backToSaved') : t('backToHome')}
+        </Button>
+      </div>
+    </div>
+  );
+}
+
 export default function Reader({ itemId, onNavigateToItem, onNavigateHome, savedView = false, onShowFeed }: ReaderProps) {
   const { t } = useTranslation('reader');
   const id = Number(itemId);
@@ -148,16 +162,7 @@ export default function Reader({ itemId, onNavigateToItem, onNavigateHome, saved
   }, [currentItemId]);
 
   if (!currentItem) {
-    return (
-      <div className="flex h-full w-full items-center justify-center">
-        <div className="text-center">
-          <p className="mb-4 text-tertiary">{t('notFound')}</p>
-          <Button color="secondary" onPress={onNavigateHome}>
-            {scope.saved ? t('backToSaved') : t('backToHome')}
-          </Button>
-        </div>
-      </div>
-    );
+    return <ArticleNotFound saved={!!scope.saved} onNavigateHome={onNavigateHome} />;
   }
 
   const nextTarget = scope.saved ? navigation.next : navigation.nextUnread;

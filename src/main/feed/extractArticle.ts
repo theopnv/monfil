@@ -74,7 +74,7 @@ function embedMarker(document: Document, embed: EmbedDescriptor, title?: string 
   return anchor;
 }
 
-function prepareEmbeds(document: Document, baseUrl: string): void {
+function prepareFrames(document: Document, baseUrl: string): void {
   for (const frame of [...document.querySelectorAll('iframe')]) {
     const rawUrl = frame.getAttribute('data-src') ?? frame.getAttribute('src');
     const embed = rawUrl ? resolveEmbedUrl(rawUrl, baseUrl) : undefined;
@@ -92,7 +92,9 @@ function prepareEmbeds(document: Document, baseUrl: string): void {
       frame.remove();
     }
   }
+}
 
+function prepareQuotes(document: Document, baseUrl: string): void {
   for (const quote of [...document.querySelectorAll('blockquote')]) {
     const source = quote.getAttribute('data-instgrm-permalink')
       ?? [...quote.querySelectorAll('a[href]')].map((link) => link.getAttribute('href')).find((href) => href && resolveEmbedUrl(href, baseUrl));
@@ -121,7 +123,8 @@ export function extractArticle(pageHtml: string, url: string): ExtractedArticle 
     }
 
     contentDom = new JSDOM(article.content, { url });
-    prepareEmbeds(contentDom.window.document, url);
+    prepareFrames(contentDom.window.document, url);
+    prepareQuotes(contentDom.window.document, url);
     const purify = createDOMPurify(dom.window);
     const body = purify.sanitize(contentDom.window.document.body.innerHTML, { ...SANITIZE_CONFIG, RETURN_DOM: true }) as HTMLElement;
     // Stryker disable next-line OptionalChaining: the textContent of an element is never null
