@@ -10,6 +10,7 @@
       <outline text="Engadget" title="Engadget" type="rss" xmlUrl="https://www.engadget.com/rss.xml"/>
       <outline text="The Register" title="The Register" type="rss" xmlUrl="https://www.theregister.com/headlines.atom"/>
       <outline text="Techmeme" title="Techmeme" type="rss" xmlUrl="https://www.techmeme.com/feed.xml"/>
+      <outline text="Joho no Todai" title="Joho no Todai" type="rss" xmlUrl="https://joho-todai.com/en/rss/"/>
     </outline>
     <outline text="Analysis">
       <outline text="Platformer" title="Platformer" type="rss" xmlUrl="https://www.platformer.news/rss/"/>
