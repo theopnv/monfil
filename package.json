@@ -57,7 +57,7 @@
     "@mozilla/readability": "^0.6.0",
     "@playwright/test": "^1.66.1",
     "@semantic-release/git": "^11.0.1",
-    "@semantic-release/npm": "^13.2.0",
+    "@semantic-release/npm": "^14.0.1",
     "@sentry/electron": "^8.5.0",
     "@sentry/vite-plugin": "^11.28.0",
     "@stryker-mutator/api": "10.2.0",
